@@ -3,13 +3,13 @@
  "index": "Nifty 500",
  "verified": true,
  "source": "https://archives.nseindia.com/content/indices/ind_nifty500list.csv",
- "built_at": "2026-11-27T01:07:27.308643+05:30",
+ "built_at": "2026-12-01T04:54:32.124485+05:30",
  "count": 501,
  "unresolved": [
   "BAGMANE",
   "BIRET",
-  "DUMMYHEG",
   "EMBASSY",
+  "HEGRAPHITE",
   "HFCL",
   "STLTECH"
  ],
@@ -1023,13 +1023,6 @@
    "instrument_key": "NSE_EQ|INE089A01031"
   },
   {
-   "symbol": "DUMMYHEG",
-   "name": "Dummy HEG Ltd.",
-   "industry": "Capital Goods",
-   "isin": "DUM545A01024",
-   "instrument_key": ""
-  },
-  {
    "symbol": "ECLERX",
    "name": "eClerx Services Ltd.",
    "industry": "Services",
@@ -1434,6 +1427,13 @@
    "industry": "Capital Goods",
    "isin": "INE545A01024",
    "instrument_key": "NSE_EQ|INE545A01024"
+  },
+  {
+   "symbol": "HEGRAPHITE",
+   "name": "HEG Ltd.",
+   "industry": "Capital Goods",
+   "isin": "INE0Y9J01020",
+   "instrument_key": ""
   },
   {
    "symbol": "HEROMOTOCO",
@@ -3667,7 +3667,6 @@
   "DMART",
   "DOMS",
   "DRREDDY",
-  "DUMMYHEG",
   "ECLERX",
   "EICHERMOT",
   "EIDPARRY",
@@ -3726,6 +3725,7 @@
   "HDFCBANK",
   "HDFCLIFE",
   "HEGAM",
+  "HEGRAPHITE",
   "HEROMOTOCO",
   "HEXT",
   "HFCL",
