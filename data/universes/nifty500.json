@@ -3,14 +3,12 @@
  "index": "Nifty 500",
  "verified": true,
  "source": "https://archives.nseindia.com/content/indices/ind_nifty500list.csv",
- "built_at": "2026-12-03T18:07:23.588076+05:30",
- "count": 501,
+ "built_at": "2026-12-08T05:19:49.901486+05:30",
+ "count": 500,
  "unresolved": [
   "BAGMANE",
   "BIRET",
   "EMBASSY",
-  "HEGRAPHITE",
-  "HFCL",
   "STLTECH"
  ],
  "members": [
@@ -1429,13 +1427,6 @@
    "instrument_key": "NSE_EQ|INE545A01024"
   },
   {
-   "symbol": "HEGRAPHITE",
-   "name": "HEG Ltd.",
-   "industry": "Capital Goods",
-   "isin": "INE0Y9J01020",
-   "instrument_key": ""
-  },
-  {
    "symbol": "HEROMOTOCO",
    "name": "Hero MotoCorp Ltd.",
    "industry": "Automobile and Auto Components",
@@ -1454,7 +1445,7 @@
    "name": "HFCL Ltd.",
    "industry": "Telecommunication",
    "isin": "INE548A01028",
-   "instrument_key": ""
+   "instrument_key": "NSE_EQ|INE548A01028"
   },
   {
    "symbol": "HINDALCO",
@@ -3725,7 +3716,6 @@
   "HDFCBANK",
   "HDFCLIFE",
   "HEGAM",
-  "HEGRAPHITE",
   "HEROMOTOCO",
   "HEXT",
   "HFCL",
