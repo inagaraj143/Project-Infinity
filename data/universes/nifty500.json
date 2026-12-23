@@ -3,7 +3,7 @@
  "index": "Nifty 500",
  "verified": true,
  "source": "https://archives.nseindia.com/content/indices/ind_nifty500list.csv",
- "built_at": "2026-12-22T23:03:23.730290+05:30",
+ "built_at": "2026-12-23T22:47:46.504935+05:30",
  "count": 500,
  "unresolved": [
   "BAGMANE",
@@ -590,8 +590,8 @@
    "symbol": "BOSCHLTD",
    "name": "Bosch Ltd.",
    "industry": "Automobile and Auto Components",
-   "isin": "INE323A01026",
-   "instrument_key": "NSE_EQ|INE323A01026"
+   "isin": "INE323A01034",
+   "instrument_key": "NSE_EQ|INE323A01034"
   },
   {
    "symbol": "BPCL",
