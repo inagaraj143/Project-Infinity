@@ -3,7 +3,7 @@
  "index": "Nifty 500",
  "verified": true,
  "source": "https://archives.nseindia.com/content/indices/ind_nifty500list.csv",
- "built_at": "2026-12-30T23:11:10.335625+05:30",
+ "built_at": "2026-12-31T23:24:40.559901+05:30",
  "count": 500,
  "unresolved": [
   "BAGMANE",
@@ -979,6 +979,13 @@
    "instrument_key": "NSE_EQ|INE872J01023"
   },
   {
+   "symbol": "DHOOTTRANS",
+   "name": "Dhoot Transmission Ltd.",
+   "industry": "Automobile and Auto Components",
+   "isin": "INE01NH01023",
+   "instrument_key": "NSE_EQ|INE01NH01023"
+  },
+  {
    "symbol": "DIVISLAB",
    "name": "Divi's Laboratories Ltd.",
    "industry": "Healthcare",
@@ -1418,13 +1425,6 @@
    "industry": "Financial Services",
    "isin": "INE795G01014",
    "instrument_key": "NSE_EQ|INE795G01014"
-  },
-  {
-   "symbol": "HEGAM",
-   "name": "HEG Advanced Materials Ltd.",
-   "industry": "Capital Goods",
-   "isin": "INE545A01024",
-   "instrument_key": "NSE_EQ|INE545A01024"
   },
   {
    "symbol": "HEROMOTOCO",
@@ -3652,6 +3652,7 @@
   "DEEPAKNTR",
   "DELHIVERY",
   "DEVYANI",
+  "DHOOTTRANS",
   "DIVISLAB",
   "DIXON",
   "DLF",
@@ -3715,7 +3716,6 @@
   "HDFCAMC",
   "HDFCBANK",
   "HDFCLIFE",
-  "HEGAM",
   "HEROMOTOCO",
   "HEXT",
   "HFCL",
